@@ -1,0 +1,359 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+/* typography */
+:root {
+ --white- : hsl(0, 100%, 100%);
+ --black- : hsl(0, 0%, 0%);
+
+ /* Primary */
+ --purple-600- : hsl(246, 80%, 60%);
+  /* orange */
+ --orange-300-work- : hsl(15, 100%, 70%);
+ --blue-300-play- : hsl(195, 74%, 62%);
+ --pink-400-study- : hsl(348, 100%, 68%);
+ --green-400-excersize- : hsl(145, 58%, 55%);
+ --purple-700-social- : hsl(264, 64%, 52%);
+ --yellow-300-self-care- : hsl(43, 84%, 65%);
+
+ /* Neutral */
+  /* Navy */
+  --navy-950-: hsl(226, 43%, 10%);
+  --navy-900- : hsl(235, 46%, 20%);
+  --purple-500- : hsl(235, 45%, 61%);
+  --navy-800- : hsl(235, 41%, 34%);
+  --navy-200- : hsl(236, 100%, 87%);
+
+/* grey */
+   --grey-200- : hsl(0°, 0%, 85%);
+
+/* spacing */
+ --spacing-0- : 0px;
+ --spacing-100- : 8px;
+ --spacing-200- : 16px;
+ --spacing-300- : 24px;
+ --spacing-400- : 32px;
+ --spacing-500- : 40px;
+   
+/* font */
+--font-size- : 18px;
+}
+
+
+/* mobile design */
+@media screen and (min-width : 375px) {
+    body {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     background: var(--navy-950-);
+     padding-top: 50px;
+     font-family: "Rubik", sans-serif;
+     color: var(--white-);
+
+    }
+
+    main {
+     display: flex;
+     flex-direction: column;
+     align-items: baseline;
+     gap: 24px;
+     width: 327px;
+     height: 1307px;
+    }
+
+    .container-1 {
+     width:100%;
+     height: 203px;
+     border-radius: 15px;
+     gap: 8px;
+     background-color: var(--navy-900-);
+    }
+
+    .name {
+     height: 133px;
+     display: flex;
+     flex-direction: row;
+     padding: 32px;
+     gap: 8px;
+     border-radius: 15px;
+     background-color: var(--purple-600-);
+
+    }
+
+    .author-img {
+     width: 64px;
+     height: 64px;
+     border: 3px solid var(--white-);
+     border-radius: 50%;
+    }
+
+    .author-info {
+     display: flex;
+     flex-direction: column;
+     color: var(--white-);
+     font-style: "Regular";
+     width: 172px;
+     height: 50px;
+     padding: 10px 0px;
+    }
+
+    .report-div {
+     font-size: 15px;
+     line-height: 18px;
+     letter-spacing: 0px;
+     opacity: 70%;
+    }
+
+    .author-info > h1 {
+     font-style: light;
+     font-size: 24px;
+     line-height: 28px;
+     font-weight: 300;
+     opacity: 90%;
+    }
+
+    .time { 
+     width: 100%;
+     height: 70px;
+     display: flex;
+     flex-direction: row;
+     align-items: center;
+     background-color: var(--navy-900-);
+     border-radius: 15px;
+
+    }
+
+    .daily, .weekly, .monthly {
+     width: 109px;
+     height: 21px;
+     font-size: 18px;
+     line-height: 21px;
+     text-align: center;
+     background-color: var(--navy-900-);
+     color: var(--purple-500-);
+     outline: none;
+     border: none;
+     padding: 0;
+     margin: 0;
+    }
+    
+    .weekly {color: var(--white-)}
+
+    .daily:hover, .weekly:hover, .monthly:hover {color: var(--white-); cursor: pointer;}
+
+    .container-2-work,
+    .container-3-play, .container-4-study,
+    .container-5-exercise, .container-6-social, .container-7-self-care {
+     width: 327px;
+     height: 160px;
+     display: flex;
+     flex-direction: column;
+     border-radius: 15px;
+    }
+
+    .color-2, .color-3, .color-4, .color-5, .color-6, .color-7  {
+     background-color: var(--orange-300-work-);
+     width: 100%;
+     height: 38px;
+     border-radius: 15px 15px 0px 0px;
+     display:flex;
+     justify-content: flex-end;
+
+    }
+
+    .work-icon {
+     width: 78px;
+     height: 78px;
+    }
+
+    .work-weekly-container, .play-weekly-container,
+    .study-weekly-container, .exercise-weekly-container, 
+    .social-weekly-container, .self-care-weekly-container {
+     width: 327px;
+     height: 122px;
+     display: flex;
+     flex-direction: column;
+     padding: 24px;
+     border-radius: 15px;
+     background-color: var(--navy-900-);
+    }
+
+    .work-weekly-container:hover, .play-weekly-container:hover,
+    .study-weekly-container:hover, .exercise-weekly-container:hover, 
+    .social-weekly-container:hover, .self-care-weekly-container:hover {
+     cursor: pointer;
+     opacity: 90%;
+    }
+
+
+    .work, .play, .study, .exercise, .social, .self-care {
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     align-items: center;
+    }
+
+    .h2-title, .h2-title-play, .h2-title-study, .h2-title-exercise,
+    .h2-title-social, .h2-title-self-care {
+     font-family: "Rubik";
+     font-weight: 500;
+     font-size: var(--font-size-);
+     line-height: 21px;
+     color: var(--white-);
+    }
+
+    .icon-ellipsis {
+     width: 21px;
+     height: 5px;
+    }
+
+    .time-box {
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     height:38px;
+     align-items: center;
+    }
+
+    .time-box p {
+     color: var(--navy-200-);
+     font-family: "Rubik", sans-serif;
+     font-weight: 400;
+    }
+
+    .h3-current, .h3-current-play, .h3-current-study,
+    .h3-current-exercise, .h3-current-social, .h3-current-self-care {
+     font-family: "Rubik";
+     font-weight: 300;
+     font-size: 32px;
+     line-height: 38px;
+     font-weight: 300;
+    }
+
+    .color-3 {background-color: var(--blue-300-play-);}
+    .play-icon {width:90px; height:90px;}
+
+    .color-4 {background-color: var(--pink-400-study-)}
+    .study-icon {width:78px; height:78px}
+
+    .color-5 {background-color: var(--green-400-excersize-)}
+    .exercise-icon {width:75px; height:60.76px;}
+
+    .color-6 {background-color: var(--purple-700-social-);}
+    .social-icon {width: 73.6px; height: 100px;}
+
+    .color-7 {background-color: var(--yellow-300-self-care-)}
+    .self-care-icon {width: 72px; height: 66px;}
+}
+
+/* tablet design */
+@media screen and (min-width: 768px) {
+
+    main{
+     width: 612px;
+     height: 677px;
+     flex-direction: unset;
+     flex-wrap: wrap;
+     align-items: unset;
+    }
+
+    .name {gap: 20px}
+
+    .time {
+     justify-content: center;
+    }
+
+    .container-2-work, .container-3-play, .container-4-study,
+    .container-5-exercise, .container-6-social, .container-7-self-care {
+     width: 188px;
+     height: 213px;
+
+    }
+
+    .work-weekly-container, .play-weekly-container,
+    .study-weekly-container, .exercise-weekly-container, 
+    .social-weekly-container, .self-care-weekly-container {
+     width: 188px;
+     height: 180px;
+     gap: 20px;
+    }
+
+    .time-box {
+     flex-direction: column;
+     width: 145px;
+     height: 92px;
+     align-items: self-start;
+     gap: 8px;
+    }
+
+    .time-box p {
+     font-size: 15px;
+     line-height: 18px;
+    }
+
+    .h3-current, .h3-current-play, .h3-current-study,
+    .h3-current-exercise, .h3-current-social, .h3-current-self-care {
+     font-size: 56px;
+    }
+
+}
+
+@media screen and (min-width: 1440px) {
+  main {
+   width: 1116px;
+   height: 520px;
+   flex-direction: column;
+   gap:32px;
+  }  
+
+  .container-1 {
+   width: 255px;
+   height: 520px;
+  }
+
+  .name {
+   width: 255px;
+   height: 354px;
+   flex-direction: column;
+  }
+
+  .author-info > h1 {
+   font-family: "Rubik";
+   font-weight: 300;
+   font-size: 40px;
+   line-height: 47px;
+  }
+
+  .time {
+   height: 166px;
+   flex-direction: column;
+   align-items: unset;
+   gap: 20px;
+  }
+    
+  .container-2-work, .container-3-play, .container-4-study,
+  .container-5-exercise, .container-6-social, .container-7-self-care {
+    width: 255px;
+    height: 244px;
+  }
+
+  .work-weekly-container, .play-weekly-container,
+  .study-weekly-container, .exercise-weekly-container, 
+  .social-weekly-container, .self-care-weekly-container {
+    width: 255px;
+    height: 180px;
+    gap: 20px;
+  }
+
+
+}
+
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+
+/* desktop design */
